@@ -3,6 +3,7 @@ import './App.css'
 import MeuComponente from './MeuComponente';
 import Painel from "./Painel"
 import Evento from './Evento';
+import Condicional from './Condicional';
 
 function App() {
   const [mensagem, setMensagem] = useState("Mensagem padrão");
@@ -12,9 +13,10 @@ function App() {
 
   return (
     <div>
-      <h1>Olá, sou uma aplicação React!</h1>
+      {/* <h1>Olá, sou uma aplicação React!</h1>
       <p>{ mensagem }</p>
-      <Evento onEnviarMensagem={onMensagemRecebida} />
+      <Evento onEnviarMensagem={onMensagemRecebida} /> */}
+      <Condicional />
     </div>
   );
 }
