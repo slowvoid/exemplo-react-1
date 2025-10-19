@@ -4,6 +4,7 @@ import MeuComponente from './MeuComponente';
 import Painel from "./Painel"
 import Evento from './Evento';
 import Condicional from './Condicional';
+import Lista from './Lista';
 
 function App() {
   const [mensagem, setMensagem] = useState("Mensagem padrão");
@@ -16,7 +17,8 @@ function App() {
       {/* <h1>Olá, sou uma aplicação React!</h1>
       <p>{ mensagem }</p>
       <Evento onEnviarMensagem={onMensagemRecebida} /> */}
-      <Condicional />
+      {/* <Condicional /> */}
+      <Lista />
     </div>
   );
 }
